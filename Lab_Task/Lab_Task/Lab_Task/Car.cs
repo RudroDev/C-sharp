@@ -16,6 +16,7 @@ namespace Lab_Task
         public override void status()
         {
             Console.WriteLine("CAR");
+            Console.WriteLine("HI");
         }
     }
 }
